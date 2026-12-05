@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "storageesp",
+  "version": "${version}",
+  "name": "Storage ESP",
+  "description": "Highlights chests, barrels and shulker boxes in loaded chunks through walls.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.storageesp.StorageEspClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
